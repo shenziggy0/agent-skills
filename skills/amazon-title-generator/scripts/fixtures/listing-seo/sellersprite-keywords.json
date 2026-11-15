@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "source": "sellersprite",
+  "mode": "official_api",
+  "api": "keyword-miner",
+  "query": {
+    "marketplace": "US",
+    "month": "202607",
+    "keywords": ["gaming chair"]
+  },
+  "request": {
+    "requestId": "ss-fixture-listing-seo"
+  },
+  "items": [
+    { "keyword": "gaming chair", "monthlySearchVolume": 50000, "missingFields": [], "raw": { "keyword": "gaming chair", "searches": 50000 } },
+    { "keyword": "ergonomic gaming chair", "monthlySearchVolume": 48000, "missingFields": [], "raw": { "keyword": "ergonomic gaming chair", "searches": 48000 } },
+    { "keyword": "computer gaming chair", "monthlySearchVolume": 46000, "missingFields": [], "raw": { "keyword": "computer gaming chair", "searches": 46000 } },
+    { "keyword": "office gaming chair", "monthlySearchVolume": 44000, "missingFields": [], "raw": { "keyword": "office gaming chair", "searches": 44000 } },
+    { "keyword": "gaming chair with footrest", "monthlySearchVolume": 42000, "missingFields": [], "raw": { "keyword": "gaming chair with footrest", "searches": 42000 } },
+    { "keyword": "reclining gaming chair", "monthlySearchVolume": 40000, "missingFields": [], "raw": { "keyword": "reclining gaming chair", "searches": 40000 } },
+    { "keyword": "gaming chair with lumbar support", "monthlySearchVolume": 38000, "missingFields": [], "raw": { "keyword": "gaming chair with lumbar support", "searches": 38000 } },
+    { "keyword": "high back gaming chair", "monthlySearchVolume": 36000, "missingFields": [], "raw": { "keyword": "high back gaming chair", "searches": 36000 } },
+    { "keyword": "adjustable gaming chair", "monthlySearchVolume": 34000, "missingFields": [], "raw": { "keyword": "adjustable gaming chair", "searches": 34000 } },
+    { "keyword": "swivel gaming chair", "monthlySearchVolume": 32000, "missingFields": [], "raw": { "keyword": "swivel gaming chair", "searches": 32000 } },
+    { "keyword": "gaming desk chair", "monthlySearchVolume": 30000, "missingFields": [], "raw": { "keyword": "gaming desk chair", "searches": 30000 } },
+    { "keyword": "pc gaming chair", "monthlySearchVolume": 28000, "missingFields": [], "raw": { "keyword": "pc gaming chair", "searches": 28000 } },
+    { "keyword": "gamer chair", "monthlySearchVolume": 26000, "missingFields": [], "raw": { "keyword": "gamer chair", "searches": 26000 } },
+    { "keyword": "gaming chair for adults", "monthlySearchVolume": 24000, "missingFields": [], "raw": { "keyword": "gaming chair for adults", "searches": 24000 } },
+    { "keyword": "home office chair", "monthlySearchVolume": 24000, "missingFields": [], "raw": { "keyword": "home office chair", "searches": 24000 } },
+    { "keyword": "ergonomic desk chair", "monthlySearchVolume": 20000, "missingFields": [], "raw": { "keyword": "ergonomic desk chair", "searches": 20000 } },
+    { "keyword": "lumbar support chair", "monthlySearchVolume": 18000, "missingFields": [], "raw": { "keyword": "lumbar support chair", "searches": 18000 } },
+    { "keyword": "adjustable armrest chair", "monthlySearchVolume": 16000, "missingFields": [], "raw": { "keyword": "adjustable armrest chair", "searches": 16000 } },
+    { "keyword": "reclining desk chair", "monthlySearchVolume": 14000, "missingFields": [], "raw": { "keyword": "reclining desk chair", "searches": 14000 } },
+    { "keyword": "high back desk chair", "monthlySearchVolume": 12000, "missingFields": [], "raw": { "keyword": "high back desk chair", "searches": 12000 } },
+    { "keyword": "swivel office chair", "monthlySearchVolume": 10000, "missingFields": [], "raw": { "keyword": "swivel office chair", "searches": 10000 } },
+    { "keyword": "padded gaming chair", "monthlySearchVolume": 9000, "missingFields": [], "raw": { "keyword": "padded gaming chair", "searches": 9000 } },
+    { "keyword": "mesh gaming chair", "monthlySearchVolume": 8000, "missingFields": [], "raw": { "keyword": "mesh gaming chair", "searches": 8000 } },
+    { "keyword": "gaming seat", "monthlySearchVolume": 7000, "missingFields": [], "raw": { "keyword": "gaming seat", "searches": 7000 } },
+    { "keyword": "computer chair", "monthlySearchVolume": 6000, "missingFields": [], "raw": { "keyword": "computer chair", "searches": 6000 } },
+    { "keyword": "Gaming-Chair", "monthlySearchVolume": 51000, "missingFields": [], "raw": { "keyword": "Gaming-Chair", "searches": 51000 } },
+    { "keyword": "chair without volume", "missingFields": ["monthlySearchVolume"], "raw": { "keyword": "chair without volume" } },
+    { "keyword": "wireless gaming mouse", "monthlySearchVolume": 100000, "missingFields": [], "raw": { "keyword": "wireless gaming mouse", "searches": 100000 } },
+    { "keyword": "best gaming chair", "monthlySearchVolume": 90000, "missingFields": [], "raw": { "keyword": "best gaming chair", "searches": 90000 } },
+    { "keyword": "FamousBrand gaming chair", "monthlySearchVolume": 80000, "missingFields": [], "raw": { "keyword": "FamousBrand gaming chair", "searches": 80000 } }
+  ],
+  "warnings": []
+}

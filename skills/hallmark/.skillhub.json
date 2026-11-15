@@ -1,0 +1,25 @@
+{
+  "aliases": [],
+  "categories": [
+    "dev-web-development"
+  ],
+  "compatibility": {
+    "skillVersion": "1.0.0"
+  },
+  "domains": [
+    "dev-programming"
+  ],
+  "id": "hallmark",
+  "owner": null,
+  "permissions": [],
+  "platforms": [
+    "general"
+  ],
+  "replacedBy": null,
+  "riskLevel": null,
+  "schemaVersion": "1",
+  "status": null,
+  "subcategories": [],
+  "tags": [],
+  "visibility": null
+}

@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "phrase": "gaming chair", "monthly": 50000 },
+    { "phrase": "ergonomic gaming chair", "monthly": 48000 },
+    { "phrase": "gaming chair with footrest", "monthly": 42000 },
+    { "phrase": "home office chair", "monthly": 24000 },
+    { "phrase": "chair without volume" }
+  ]
+}

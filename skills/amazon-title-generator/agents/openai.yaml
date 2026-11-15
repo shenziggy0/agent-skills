@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊 Listing 生成"
+  short_description: "生成完整亚马逊 Listing 并校验标题与 Item Highlights 合规"
+  default_prompt: "Use $amazon-title-generator to create a compliant Amazon Listing with a title, Item Highlight, bullet points, search terms, and product description, validate it with the bundled scripts, then output each field as copyable Markdown."

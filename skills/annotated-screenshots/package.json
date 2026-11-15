@@ -1,0 +1,9 @@
+{
+  "name": "annotated-screenshots",
+  "private": true,
+  "type": "module",
+  "description": "真实界面截图 + 红框编号箭头标注",
+  "dependencies": {
+    "playwright-core": "1.48.2"
+  }
+}

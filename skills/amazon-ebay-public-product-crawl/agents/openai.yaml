@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon/eBay 未登录商品抓取"
+  short_description: "未登录抓取 Amazon 与 eBay 商品快照能力"
+  default_prompt: "Use $amazon-ebay-public-product-crawl to crawl one public Amazon or eBay product URL and return a structured product snapshot."
